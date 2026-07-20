@@ -1,0 +1,86 @@
+{
+  "categories": {
+    "abp": {
+      "source": "vitaldb",
+      "priority": "P1",
+      "available_cases": 3645,
+      "catalog": "catalog/abp/catalog.json"
+    },
+    "advanced_hemodynamics": {
+      "source": "vitaldb",
+      "priority": "P3",
+      "available_cases": 940,
+      "catalog": "catalog/advanced_hemodynamics/catalog.json"
+    },
+    "bis_eeg": {
+      "source": "vitaldb",
+      "priority": "P2",
+      "available_cases": 5871,
+      "catalog": "catalog/bis_eeg/catalog.json"
+    },
+    "capnography": {
+      "source": "vitaldb",
+      "priority": "P1",
+      "available_cases": 6362,
+      "catalog": "catalog/capnography/catalog.json"
+    },
+    "cvp": {
+      "source": "vitaldb",
+      "priority": "P2",
+      "available_cases": 1586,
+      "catalog": "catalog/cvp/catalog.json"
+    },
+    "ecg": {
+      "source": "vitaldb",
+      "priority": "P1",
+      "available_cases": 6355,
+      "catalog": "catalog/ecg/catalog.json"
+    },
+    "ecg_arrhythmia": {
+      "source": "vitaldb_arrhythmia",
+      "priority": "P0",
+      "annotation_archive": "external/vitaldb_arrhythmia/1.0.0/vitaldb-arrhythmia-1.0.0.zip",
+      "available_cases": 482,
+      "catalog": "catalog/ecg_arrhythmia/catalog.json"
+    },
+    "infusion": {
+      "source": "vitaldb",
+      "priority": "P3",
+      "available_cases": 4844,
+      "catalog": "catalog/infusion/catalog.json"
+    },
+    "monitor_parameters": {
+      "source": "vitaldb",
+      "priority": "P1",
+      "available_cases": 5763,
+      "catalog": "catalog/monitor_parameters/catalog.json"
+    },
+    "multimodal_core": {
+      "source": "vitaldb",
+      "priority": "P0",
+      "available_cases": 3442,
+      "catalog": "catalog/multimodal_core/catalog.json"
+    },
+    "pleth": {
+      "source": "vitaldb",
+      "priority": "P1",
+      "available_cases": 6157,
+      "catalog": "catalog/pleth/catalog.json"
+    },
+    "pulsedb_vital": {
+      "source": "pulsedb_vital",
+      "priority": "P1",
+      "state": "deferred_large_download",
+      "parts": 10
+    },
+    "ventilation": {
+      "source": "vitaldb",
+      "priority": "P2",
+      "available_cases": 6360,
+      "catalog": "catalog/ventilation/catalog.json"
+    }
+  },
+  "official_cases": 6388,
+  "official_tracks": 486449,
+  "source_version": "1.0.1"
+}

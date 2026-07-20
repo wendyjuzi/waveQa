@@ -1,0 +1,10 @@
+{
+  "backend": "openai",
+  "base_url": "http://gpu-server:8000/v1",
+  "model": "qwen-vl",
+  "api_key_env": "WAVEQA_API_KEY",
+  "timeout_sec": 120,
+  "max_tokens": 1024,
+  "temperature": 0.0
+}
+

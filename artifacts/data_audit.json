@@ -1,0 +1,71 @@
+{
+  "dataset_root": "C:\\Users\\32782\\Downloads\\科研\\WaveQa\\Anes_Dataset",
+  "snapshots": 1667,
+  "snapshot_cases": 836,
+  "subjects": 795,
+  "images": 1667,
+  "image_cases": 836,
+  "image_dimensions": {
+    "1650x1035": 37,
+    "1650x1380": 73,
+    "1650x1725": 65,
+    "1650x2070": 191,
+    "1650x2414": 592,
+    "1650x2760": 484,
+    "1650x3105": 118,
+    "1650x3450": 3,
+    "1650x3794": 36,
+    "1650x4140": 36,
+    "1650x4485": 30,
+    "1650x690": 2
+  },
+  "generated_llm_rows": 1483,
+  "generated_llm_cases": 796,
+  "generated_llm_rows_with_mojibake_signal": 0,
+  "unique_snapshot_image_matches": 1667,
+  "manifest_samples": 1667,
+  "unmatched_or_ambiguous_snapshots": 0,
+  "orphan_or_ambiguous_images": 0,
+  "available_parameter_targets": {
+    "BIS": 1272,
+    "BT": 234,
+    "CI": 98,
+    "CO": 98,
+    "CVP": 743,
+    "DBP": 1404,
+    "ETCO2": 1636,
+    "HR": 1650,
+    "MBP": 1424,
+    "SBP": 1428,
+    "SPO2": 1662,
+    "SV": 98,
+    "SVV": 98
+  },
+  "split_samples": {
+    "validation": 141,
+    "train": 1215,
+    "test": 311
+  },
+  "split_patients": {
+    "train": 580,
+    "validation": 68,
+    "test": 147
+  },
+  "supported_now": [
+    "trend-plot latest-value extraction"
+  ],
+  "not_supported_by_current_assets": [
+    "raw ECG/ABP/Pleth/EtCO2 morphology understanding",
+    "bedside-monitor OCR, alarm thresholds, and device-state extraction",
+    "monitor-screen grounding",
+    "TEE anatomy or lesion grounding and description",
+    "chest-radiograph description",
+    "12-lead diagnostic ECG description"
+  ],
+  "critical_warnings": [
+    "Do not use GPT/Miller-generated clinical recommendations as benchmark ground truth.",
+    "Keep every subject in exactly one split; case-level random splitting can leak patients.",
+    "Silver targets are derived from the same structured values used to render the images.",
+    "The current trend plots are not a proxy for high-frequency waveform morphology."
+  ]
+}

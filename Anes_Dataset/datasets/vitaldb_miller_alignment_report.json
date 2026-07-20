@@ -1,0 +1,125 @@
+{
+  "total_evaluated": 1667,
+  "aligned": 486,
+  "partially_aligned": 13,
+  "misaligned": 174,
+  "potentially_inaccurate": 174,
+  "uncertain": 994,
+  "misaligned_ratio": 0.10437912417516497,
+  "potentially_inaccurate_ratio": 0.10437912417516497,
+  "high_risk_conflicts": 172,
+  "verdict_counts": {
+    "uncertain": 994,
+    "aligned": 486,
+    "misaligned": 174,
+    "partially_aligned": 13
+  },
+  "top_reasons": [
+    [
+      "insufficient_discriminative_signal",
+      994
+    ],
+    [
+      "action_class_matches_miller_priority",
+      486
+    ],
+    [
+      "低灌注场景下应先稳灌注，VitalDB策略可能进一步压低血压。",
+      110
+    ],
+    [
+      "BIS高但MAP已接近/低于灌注安全边界时，单纯加深催眠药风险偏高。",
+      21
+    ],
+    [
+      "MAP<65时继续升级催眠/吸入麻醉或扩血管药，方向上不符合灌注优先。",
+      21
+    ],
+    [
+      "BIS升高支持加深镇静/镇痛，但MAP接近灌注下限，需小步滴定和复评。",
+      13
+    ],
+    [
+      "重度低血压时升级瑞芬太尼可能进一步抑制交感反应，应先纠正灌注。",
+      11
+    ],
+    [
+      "低氧场景下优先氧合，但VitalDB策略偏向加深麻醉或降压。",
+      8
+    ],
+    [
+      "肾上腺素不宜作为非抢救性常规升压手段。",
+      2
+    ],
+    [
+      "不明原因心动过缓合并低血压时升级瑞芬太尼可加重缓慢性循环抑制。",
+      1
+    ]
+  ],
+  "medication_key_counts": {
+    "PPF20_RATE": 197,
+    "PPF20_VOL": 900,
+    "RFTN20_VOL": 372,
+    "RFTN20_RATE": 184,
+    "NEPI_VOL": 3,
+    "RFTN50_RATE": 2,
+    "PHEN_VOL": 1,
+    "RFTN50_VOL": 3,
+    "EPI_RATE": 2,
+    "PHEN_RATE": 1,
+    "ROC_RATE": 1,
+    "MRN_RATE": 1
+  },
+  "top_misaligned_medication_keys": [
+    [
+      "PPF20_VOL",
+      123
+    ],
+    [
+      "PPF20_RATE",
+      36
+    ],
+    [
+      "RFTN20_VOL",
+      8
+    ],
+    [
+      "RFTN20_RATE",
+      4
+    ],
+    [
+      "EPI_RATE",
+      2
+    ],
+    [
+      "MRN_RATE",
+      1
+    ]
+  ],
+  "top_inaccurate_medication_keys": [
+    [
+      "PPF20_VOL",
+      123
+    ],
+    [
+      "PPF20_RATE",
+      36
+    ],
+    [
+      "RFTN20_VOL",
+      8
+    ],
+    [
+      "RFTN20_RATE",
+      4
+    ],
+    [
+      "EPI_RATE",
+      2
+    ],
+    [
+      "MRN_RATE",
+      1
+    ]
+  ]
+}

@@ -1,0 +1,122 @@
+{
+  "sample_id": "vitaldb-event-000001",
+  "patient_id": "subject-0001",
+  "study_id": "case-0001",
+  "task": "anesthesia_diagnosis",
+  "modality": "anesthesia_event_panel",
+  "media": [
+    {
+      "path": "images/vitaldb-event-000001_short.png",
+      "media_type": "image",
+      "role": "short_waveform",
+      "visible_until_sec": 0.0
+    },
+    {
+      "path": "images/vitaldb-event-000001_context.png",
+      "media_type": "image",
+      "role": "context_waveform",
+      "visible_until_sec": 0.0
+    },
+    {
+      "path": "images/vitaldb-event-000001_trend.png",
+      "media_type": "image",
+      "role": "numeric_trend",
+      "visible_until_sec": 0.0
+    }
+  ],
+  "knowledge_references": [
+    {
+      "reference_id": "local-hypotension-policy-v1-sec2",
+      "document_type": "clinical_guideline",
+      "title": "Example local perioperative hypotension labeling policy",
+      "version": "v1",
+      "organization": "replace-with-source-organization",
+      "section": "Event definition and initial assessment",
+      "excerpt": "Example placeholder: define the duration and pressure threshold used to label an intraoperative hypotension event, then assess signal validity before assigning a cause.",
+      "source_uri": null
+    },
+    {
+      "reference_id": "generic-abp-manual-sec-signal-quality",
+      "document_type": "device_manual",
+      "title": "Example invasive arterial pressure module manual",
+      "version": "replace-with-device-version",
+      "organization": "replace-with-device-manufacturer",
+      "section": "Signal quality and troubleshooting",
+      "excerpt": "Example placeholder: verify transducer level, zeroing, tubing, flush state and waveform damping before interpreting an abnormal arterial pressure value.",
+      "source_uri": null
+    }
+  ],
+  "prompt": "Review the synchronized perioperative monitor images and return the anesthesia diagnosis JSON. Report only findings supported by visible evidence.",
+  "answer": {
+    "parameters": [],
+    "waveforms": [],
+    "groundings": [],
+    "device_status": [],
+    "diagnosis": {
+      "diagnostic_family": "hemodynamic",
+      "primary_diagnosis": "intraoperative_hypotension",
+      "status": "present",
+      "severity": "severe",
+      "certainty": "confirmed",
+      "secondary_diagnoses": [],
+      "observable_findings": [
+        "sustained_low_mean_arterial_pressure",
+        "reduced_arterial_pulse_pressure"
+      ],
+      "evidence": [
+        {
+          "channel": "ABP",
+          "findings": ["low_mean_pressure", "reduced_pulse_pressure"],
+          "temporal_start_sec": -45.0,
+          "temporal_end_sec": 0.0
+        }
+      ],
+      "differential_diagnoses": ["vasodilation", "hypovolemia"],
+      "likely_causes": ["vasodilation"],
+      "artifacts": [],
+      "urgency": "urgent",
+      "recommended_actions": [
+        "verify_arterial_pressure_signal",
+        "assess_anesthetic_depth_and_recent_drugs",
+        "consider_vasopressor"
+      ],
+      "limitations": []
+    }
+  },
+  "provenance": {
+    "dataset": "VitalDB event-centered anesthesia benchmark",
+    "source_record": "case-0001@event-000001",
+    "label_source": "Qwen-VL auto-annotation with guideline/manual retrieval",
+    "label_tier": "weak",
+    "field_label_tiers": {
+      "primary_diagnosis": "weak",
+      "severity": "weak",
+      "certainty": "weak",
+      "observable_findings": "weak",
+      "evidence": "weak",
+      "likely_causes": "weak",
+      "urgency": "weak",
+      "recommended_actions": "weak"
+    },
+    "reviewed_by": [],
+    "annotation_model": "Qwen/Qwen2.5-VL-7B-Instruct",
+    "annotation_prompt_version": "anesthesia-diagnosis-v1",
+    "knowledge_reference_ids": [
+      "local-hypotension-policy-v1-sec2",
+      "generic-abp-manual-sec-signal-quality"
+    ]
+  },
+  "outcome_audit": {
+    "observation_start_sec": 0.0,
+    "observation_end_sec": 300.0,
+    "actual_interventions": ["phenylephrine_administered"],
+    "intervention_response": ["mean_arterial_pressure_increased"],
+    "clinical_outcomes": [],
+    "source": "VitalDB pump and monitor tracks",
+    "reviewed_by": []
+  },
+  "metadata": {
+    "index_time_sec": 1842.0,
+    "time_reference": "all visible times are relative to T0=0"
+  }
+}

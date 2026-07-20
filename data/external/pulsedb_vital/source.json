@@ -1,0 +1,47 @@
+{
+  "repository": "https://github.com/pulselabteam/PulseDB",
+  "version": "v2_0",
+  "license": "CC BY-NC-SA 4.0 for PulseDB_Vital",
+  "parts": [
+    {
+      "filename": "PulseDB_Vital.zip.001",
+      "url": "https://rutgers.box.com/shared/static/vtxoksmn7emeaxypb2prywgwscuefoqa.001"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.002",
+      "url": "https://rutgers.box.com/shared/static/euzkek7c3xoy62jisheuxqar7z5y8xig.002"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.003",
+      "url": "https://rutgers.box.com/shared/static/49lngo0benxfjw193jnqz9tctlyb3qam.003"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.004",
+      "url": "https://rutgers.box.com/shared/static/jf4fwgkmhry20mf5tcg9t0wxvky64um0.004"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.005",
+      "url": "https://rutgers.box.com/shared/static/2lgxysbskfuapsaan4jypvmm8316fdkc.005"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.006",
+      "url": "https://rutgers.box.com/shared/static/x27ktb4qsx43razwo4tjmxq9v1ro0x3y.006"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.007",
+      "url": "https://rutgers.box.com/shared/static/q0t36fikgf3pimhvnerwwnovfr0umtp8.007"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.008",
+      "url": "https://rutgers.box.com/shared/static/ihckx2g0f981g5yz2x8v5rgwndl6yebw.008"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.009",
+      "url": "https://rutgers.box.com/shared/static/y8j14h8tvi5b3du8nap9dnura1omfrk6.009"
+    },
+    {
+      "filename": "PulseDB_Vital.zip.010",
+      "url": "https://rutgers.box.com/shared/static/fu0m9tx33jkxywq32shh0g8dg3not15u.010"
+    }
+  ]
+}

@@ -1,0 +1,4139 @@
+{
+  "category": {
+    "name": "ecg_arrhythmia",
+    "source": "vitaldb_arrhythmia",
+    "description": "Expert-validated beat, rhythm, and signal-quality ECG labels.",
+    "tasks": [
+      "waveform_classification",
+      "visual_grounding",
+      "visual_description"
+    ],
+    "tracks": [
+      "SNUADC/ECG_II",
+      "SNUADC/ECG_V5",
+      "Solar8000/HR"
+    ],
+    "required_all": [
+      "SNUADC/ECG_II"
+    ],
+    "required_any": [],
+    "priority": "P0",
+    "large_download": false
+  },
+  "case_count": 482,
+  "cases": [
+    {
+      "caseid": 12,
+      "raw_file": "raw/vitaldb/cases/12.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 13,
+      "raw_file": "raw/vitaldb/cases/13.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 19,
+      "raw_file": "raw/vitaldb/cases/19.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 42,
+      "raw_file": "raw/vitaldb/cases/42.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 96,
+      "raw_file": "raw/vitaldb/cases/96.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 98,
+      "raw_file": "raw/vitaldb/cases/98.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 103,
+      "raw_file": "raw/vitaldb/cases/103.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 110,
+      "raw_file": "raw/vitaldb/cases/110.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 114,
+      "raw_file": "raw/vitaldb/cases/114.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 146,
+      "raw_file": "raw/vitaldb/cases/146.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 158,
+      "raw_file": "raw/vitaldb/cases/158.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 166,
+      "raw_file": "raw/vitaldb/cases/166.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 174,
+      "raw_file": "raw/vitaldb/cases/174.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 178,
+      "raw_file": "raw/vitaldb/cases/178.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 208,
+      "raw_file": "raw/vitaldb/cases/208.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 212,
+      "raw_file": "raw/vitaldb/cases/212.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 230,
+      "raw_file": "raw/vitaldb/cases/230.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 232,
+      "raw_file": "raw/vitaldb/cases/232.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 244,
+      "raw_file": "raw/vitaldb/cases/244.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 251,
+      "raw_file": "raw/vitaldb/cases/251.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 253,
+      "raw_file": "raw/vitaldb/cases/253.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 257,
+      "raw_file": "raw/vitaldb/cases/257.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 285,
+      "raw_file": "raw/vitaldb/cases/285.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 337,
+      "raw_file": "raw/vitaldb/cases/337.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 345,
+      "raw_file": "raw/vitaldb/cases/345.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 347,
+      "raw_file": "raw/vitaldb/cases/347.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 365,
+      "raw_file": "raw/vitaldb/cases/365.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 371,
+      "raw_file": "raw/vitaldb/cases/371.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 382,
+      "raw_file": "raw/vitaldb/cases/382.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 387,
+      "raw_file": "raw/vitaldb/cases/387.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 388,
+      "raw_file": "raw/vitaldb/cases/388.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 397,
+      "raw_file": "raw/vitaldb/cases/397.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 447,
+      "raw_file": "raw/vitaldb/cases/447.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 458,
+      "raw_file": "raw/vitaldb/cases/458.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 472,
+      "raw_file": "raw/vitaldb/cases/472.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 484,
+      "raw_file": "raw/vitaldb/cases/484.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 521,
+      "raw_file": "raw/vitaldb/cases/521.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 539,
+      "raw_file": "raw/vitaldb/cases/539.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 541,
+      "raw_file": "raw/vitaldb/cases/541.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 544,
+      "raw_file": "raw/vitaldb/cases/544.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 554,
+      "raw_file": "raw/vitaldb/cases/554.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 565,
+      "raw_file": "raw/vitaldb/cases/565.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 569,
+      "raw_file": "raw/vitaldb/cases/569.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 581,
+      "raw_file": "raw/vitaldb/cases/581.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 584,
+      "raw_file": "raw/vitaldb/cases/584.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 603,
+      "raw_file": "raw/vitaldb/cases/603.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 634,
+      "raw_file": "raw/vitaldb/cases/634.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 643,
+      "raw_file": "raw/vitaldb/cases/643.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 657,
+      "raw_file": "raw/vitaldb/cases/657.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 661,
+      "raw_file": "raw/vitaldb/cases/661.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 672,
+      "raw_file": "raw/vitaldb/cases/672.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 696,
+      "raw_file": "raw/vitaldb/cases/696.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 708,
+      "raw_file": "raw/vitaldb/cases/708.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 713,
+      "raw_file": "raw/vitaldb/cases/713.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 746,
+      "raw_file": "raw/vitaldb/cases/746.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 753,
+      "raw_file": "raw/vitaldb/cases/753.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 758,
+      "raw_file": "raw/vitaldb/cases/758.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 788,
+      "raw_file": "raw/vitaldb/cases/788.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 816,
+      "raw_file": "raw/vitaldb/cases/816.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 846,
+      "raw_file": "raw/vitaldb/cases/846.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 853,
+      "raw_file": "raw/vitaldb/cases/853.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 862,
+      "raw_file": "raw/vitaldb/cases/862.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 864,
+      "raw_file": "raw/vitaldb/cases/864.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 884,
+      "raw_file": "raw/vitaldb/cases/884.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 916,
+      "raw_file": "raw/vitaldb/cases/916.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 939,
+      "raw_file": "raw/vitaldb/cases/939.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 964,
+      "raw_file": "raw/vitaldb/cases/964.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 965,
+      "raw_file": "raw/vitaldb/cases/965.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 984,
+      "raw_file": "raw/vitaldb/cases/984.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 985,
+      "raw_file": "raw/vitaldb/cases/985.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1001,
+      "raw_file": "raw/vitaldb/cases/1001.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1002,
+      "raw_file": "raw/vitaldb/cases/1002.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1018,
+      "raw_file": "raw/vitaldb/cases/1018.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1023,
+      "raw_file": "raw/vitaldb/cases/1023.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1063,
+      "raw_file": "raw/vitaldb/cases/1063.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1072,
+      "raw_file": "raw/vitaldb/cases/1072.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1083,
+      "raw_file": "raw/vitaldb/cases/1083.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1086,
+      "raw_file": "raw/vitaldb/cases/1086.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1110,
+      "raw_file": "raw/vitaldb/cases/1110.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1115,
+      "raw_file": "raw/vitaldb/cases/1115.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1121,
+      "raw_file": "raw/vitaldb/cases/1121.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1127,
+      "raw_file": "raw/vitaldb/cases/1127.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1145,
+      "raw_file": "raw/vitaldb/cases/1145.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1157,
+      "raw_file": "raw/vitaldb/cases/1157.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1165,
+      "raw_file": "raw/vitaldb/cases/1165.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1191,
+      "raw_file": "raw/vitaldb/cases/1191.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1207,
+      "raw_file": "raw/vitaldb/cases/1207.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1269,
+      "raw_file": "raw/vitaldb/cases/1269.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1276,
+      "raw_file": "raw/vitaldb/cases/1276.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1292,
+      "raw_file": "raw/vitaldb/cases/1292.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1293,
+      "raw_file": "raw/vitaldb/cases/1293.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1314,
+      "raw_file": "raw/vitaldb/cases/1314.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1317,
+      "raw_file": "raw/vitaldb/cases/1317.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1350,
+      "raw_file": "raw/vitaldb/cases/1350.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1367,
+      "raw_file": "raw/vitaldb/cases/1367.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1375,
+      "raw_file": "raw/vitaldb/cases/1375.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1377,
+      "raw_file": "raw/vitaldb/cases/1377.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1378,
+      "raw_file": "raw/vitaldb/cases/1378.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1398,
+      "raw_file": "raw/vitaldb/cases/1398.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1404,
+      "raw_file": "raw/vitaldb/cases/1404.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1407,
+      "raw_file": "raw/vitaldb/cases/1407.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1415,
+      "raw_file": "raw/vitaldb/cases/1415.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1420,
+      "raw_file": "raw/vitaldb/cases/1420.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1481,
+      "raw_file": "raw/vitaldb/cases/1481.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1484,
+      "raw_file": "raw/vitaldb/cases/1484.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1488,
+      "raw_file": "raw/vitaldb/cases/1488.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1523,
+      "raw_file": "raw/vitaldb/cases/1523.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1590,
+      "raw_file": "raw/vitaldb/cases/1590.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1605,
+      "raw_file": "raw/vitaldb/cases/1605.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1607,
+      "raw_file": "raw/vitaldb/cases/1607.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1622,
+      "raw_file": "raw/vitaldb/cases/1622.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1623,
+      "raw_file": "raw/vitaldb/cases/1623.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1626,
+      "raw_file": "raw/vitaldb/cases/1626.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1628,
+      "raw_file": "raw/vitaldb/cases/1628.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1632,
+      "raw_file": "raw/vitaldb/cases/1632.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1665,
+      "raw_file": "raw/vitaldb/cases/1665.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1699,
+      "raw_file": "raw/vitaldb/cases/1699.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1714,
+      "raw_file": "raw/vitaldb/cases/1714.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1730,
+      "raw_file": "raw/vitaldb/cases/1730.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1733,
+      "raw_file": "raw/vitaldb/cases/1733.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1738,
+      "raw_file": "raw/vitaldb/cases/1738.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1755,
+      "raw_file": "raw/vitaldb/cases/1755.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1776,
+      "raw_file": "raw/vitaldb/cases/1776.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1798,
+      "raw_file": "raw/vitaldb/cases/1798.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1800,
+      "raw_file": "raw/vitaldb/cases/1800.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1807,
+      "raw_file": "raw/vitaldb/cases/1807.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1810,
+      "raw_file": "raw/vitaldb/cases/1810.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1813,
+      "raw_file": "raw/vitaldb/cases/1813.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1827,
+      "raw_file": "raw/vitaldb/cases/1827.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1828,
+      "raw_file": "raw/vitaldb/cases/1828.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1835,
+      "raw_file": "raw/vitaldb/cases/1835.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1840,
+      "raw_file": "raw/vitaldb/cases/1840.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1901,
+      "raw_file": "raw/vitaldb/cases/1901.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1903,
+      "raw_file": "raw/vitaldb/cases/1903.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1914,
+      "raw_file": "raw/vitaldb/cases/1914.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1915,
+      "raw_file": "raw/vitaldb/cases/1915.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1957,
+      "raw_file": "raw/vitaldb/cases/1957.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1959,
+      "raw_file": "raw/vitaldb/cases/1959.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1994,
+      "raw_file": "raw/vitaldb/cases/1994.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 1996,
+      "raw_file": "raw/vitaldb/cases/1996.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2008,
+      "raw_file": "raw/vitaldb/cases/2008.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2016,
+      "raw_file": "raw/vitaldb/cases/2016.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2018,
+      "raw_file": "raw/vitaldb/cases/2018.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2040,
+      "raw_file": "raw/vitaldb/cases/2040.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2042,
+      "raw_file": "raw/vitaldb/cases/2042.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2054,
+      "raw_file": "raw/vitaldb/cases/2054.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2058,
+      "raw_file": "raw/vitaldb/cases/2058.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2067,
+      "raw_file": "raw/vitaldb/cases/2067.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2071,
+      "raw_file": "raw/vitaldb/cases/2071.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2103,
+      "raw_file": "raw/vitaldb/cases/2103.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2130,
+      "raw_file": "raw/vitaldb/cases/2130.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2149,
+      "raw_file": "raw/vitaldb/cases/2149.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2158,
+      "raw_file": "raw/vitaldb/cases/2158.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2161,
+      "raw_file": "raw/vitaldb/cases/2161.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2191,
+      "raw_file": "raw/vitaldb/cases/2191.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2212,
+      "raw_file": "raw/vitaldb/cases/2212.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2213,
+      "raw_file": "raw/vitaldb/cases/2213.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2218,
+      "raw_file": "raw/vitaldb/cases/2218.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2221,
+      "raw_file": "raw/vitaldb/cases/2221.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2231,
+      "raw_file": "raw/vitaldb/cases/2231.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2246,
+      "raw_file": "raw/vitaldb/cases/2246.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2252,
+      "raw_file": "raw/vitaldb/cases/2252.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2283,
+      "raw_file": "raw/vitaldb/cases/2283.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2296,
+      "raw_file": "raw/vitaldb/cases/2296.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2305,
+      "raw_file": "raw/vitaldb/cases/2305.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2306,
+      "raw_file": "raw/vitaldb/cases/2306.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2345,
+      "raw_file": "raw/vitaldb/cases/2345.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2348,
+      "raw_file": "raw/vitaldb/cases/2348.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2349,
+      "raw_file": "raw/vitaldb/cases/2349.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2381,
+      "raw_file": "raw/vitaldb/cases/2381.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2387,
+      "raw_file": "raw/vitaldb/cases/2387.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2397,
+      "raw_file": "raw/vitaldb/cases/2397.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2399,
+      "raw_file": "raw/vitaldb/cases/2399.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2400,
+      "raw_file": "raw/vitaldb/cases/2400.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2424,
+      "raw_file": "raw/vitaldb/cases/2424.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2428,
+      "raw_file": "raw/vitaldb/cases/2428.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2432,
+      "raw_file": "raw/vitaldb/cases/2432.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2447,
+      "raw_file": "raw/vitaldb/cases/2447.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2453,
+      "raw_file": "raw/vitaldb/cases/2453.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2480,
+      "raw_file": "raw/vitaldb/cases/2480.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2489,
+      "raw_file": "raw/vitaldb/cases/2489.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2495,
+      "raw_file": "raw/vitaldb/cases/2495.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2505,
+      "raw_file": "raw/vitaldb/cases/2505.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2549,
+      "raw_file": "raw/vitaldb/cases/2549.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2556,
+      "raw_file": "raw/vitaldb/cases/2556.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2558,
+      "raw_file": "raw/vitaldb/cases/2558.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2585,
+      "raw_file": "raw/vitaldb/cases/2585.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2588,
+      "raw_file": "raw/vitaldb/cases/2588.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2596,
+      "raw_file": "raw/vitaldb/cases/2596.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2601,
+      "raw_file": "raw/vitaldb/cases/2601.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2611,
+      "raw_file": "raw/vitaldb/cases/2611.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2618,
+      "raw_file": "raw/vitaldb/cases/2618.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2634,
+      "raw_file": "raw/vitaldb/cases/2634.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2651,
+      "raw_file": "raw/vitaldb/cases/2651.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2662,
+      "raw_file": "raw/vitaldb/cases/2662.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2668,
+      "raw_file": "raw/vitaldb/cases/2668.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2686,
+      "raw_file": "raw/vitaldb/cases/2686.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2693,
+      "raw_file": "raw/vitaldb/cases/2693.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2699,
+      "raw_file": "raw/vitaldb/cases/2699.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2717,
+      "raw_file": "raw/vitaldb/cases/2717.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2722,
+      "raw_file": "raw/vitaldb/cases/2722.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2735,
+      "raw_file": "raw/vitaldb/cases/2735.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2762,
+      "raw_file": "raw/vitaldb/cases/2762.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2772,
+      "raw_file": "raw/vitaldb/cases/2772.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2775,
+      "raw_file": "raw/vitaldb/cases/2775.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2778,
+      "raw_file": "raw/vitaldb/cases/2778.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2795,
+      "raw_file": "raw/vitaldb/cases/2795.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2810,
+      "raw_file": "raw/vitaldb/cases/2810.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2827,
+      "raw_file": "raw/vitaldb/cases/2827.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2836,
+      "raw_file": "raw/vitaldb/cases/2836.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2844,
+      "raw_file": "raw/vitaldb/cases/2844.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2847,
+      "raw_file": "raw/vitaldb/cases/2847.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2852,
+      "raw_file": "raw/vitaldb/cases/2852.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2863,
+      "raw_file": "raw/vitaldb/cases/2863.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2872,
+      "raw_file": "raw/vitaldb/cases/2872.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2878,
+      "raw_file": "raw/vitaldb/cases/2878.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2891,
+      "raw_file": "raw/vitaldb/cases/2891.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2906,
+      "raw_file": "raw/vitaldb/cases/2906.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2907,
+      "raw_file": "raw/vitaldb/cases/2907.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2916,
+      "raw_file": "raw/vitaldb/cases/2916.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2922,
+      "raw_file": "raw/vitaldb/cases/2922.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2928,
+      "raw_file": "raw/vitaldb/cases/2928.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2932,
+      "raw_file": "raw/vitaldb/cases/2932.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2934,
+      "raw_file": "raw/vitaldb/cases/2934.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2947,
+      "raw_file": "raw/vitaldb/cases/2947.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2948,
+      "raw_file": "raw/vitaldb/cases/2948.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 2972,
+      "raw_file": "raw/vitaldb/cases/2972.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3009,
+      "raw_file": "raw/vitaldb/cases/3009.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3020,
+      "raw_file": "raw/vitaldb/cases/3020.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3024,
+      "raw_file": "raw/vitaldb/cases/3024.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3077,
+      "raw_file": "raw/vitaldb/cases/3077.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3098,
+      "raw_file": "raw/vitaldb/cases/3098.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3110,
+      "raw_file": "raw/vitaldb/cases/3110.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3125,
+      "raw_file": "raw/vitaldb/cases/3125.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3129,
+      "raw_file": "raw/vitaldb/cases/3129.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3134,
+      "raw_file": "raw/vitaldb/cases/3134.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3136,
+      "raw_file": "raw/vitaldb/cases/3136.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3146,
+      "raw_file": "raw/vitaldb/cases/3146.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3152,
+      "raw_file": "raw/vitaldb/cases/3152.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3164,
+      "raw_file": "raw/vitaldb/cases/3164.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3167,
+      "raw_file": "raw/vitaldb/cases/3167.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3170,
+      "raw_file": "raw/vitaldb/cases/3170.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3187,
+      "raw_file": "raw/vitaldb/cases/3187.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3188,
+      "raw_file": "raw/vitaldb/cases/3188.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3189,
+      "raw_file": "raw/vitaldb/cases/3189.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3216,
+      "raw_file": "raw/vitaldb/cases/3216.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3250,
+      "raw_file": "raw/vitaldb/cases/3250.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3255,
+      "raw_file": "raw/vitaldb/cases/3255.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3271,
+      "raw_file": "raw/vitaldb/cases/3271.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3299,
+      "raw_file": "raw/vitaldb/cases/3299.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3306,
+      "raw_file": "raw/vitaldb/cases/3306.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3323,
+      "raw_file": "raw/vitaldb/cases/3323.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3328,
+      "raw_file": "raw/vitaldb/cases/3328.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3329,
+      "raw_file": "raw/vitaldb/cases/3329.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3331,
+      "raw_file": "raw/vitaldb/cases/3331.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3340,
+      "raw_file": "raw/vitaldb/cases/3340.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3354,
+      "raw_file": "raw/vitaldb/cases/3354.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3361,
+      "raw_file": "raw/vitaldb/cases/3361.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3366,
+      "raw_file": "raw/vitaldb/cases/3366.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3372,
+      "raw_file": "raw/vitaldb/cases/3372.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3398,
+      "raw_file": "raw/vitaldb/cases/3398.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3409,
+      "raw_file": "raw/vitaldb/cases/3409.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3421,
+      "raw_file": "raw/vitaldb/cases/3421.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3426,
+      "raw_file": "raw/vitaldb/cases/3426.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3433,
+      "raw_file": "raw/vitaldb/cases/3433.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3434,
+      "raw_file": "raw/vitaldb/cases/3434.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3449,
+      "raw_file": "raw/vitaldb/cases/3449.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3481,
+      "raw_file": "raw/vitaldb/cases/3481.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3492,
+      "raw_file": "raw/vitaldb/cases/3492.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3514,
+      "raw_file": "raw/vitaldb/cases/3514.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3517,
+      "raw_file": "raw/vitaldb/cases/3517.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3518,
+      "raw_file": "raw/vitaldb/cases/3518.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3519,
+      "raw_file": "raw/vitaldb/cases/3519.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3524,
+      "raw_file": "raw/vitaldb/cases/3524.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3525,
+      "raw_file": "raw/vitaldb/cases/3525.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3535,
+      "raw_file": "raw/vitaldb/cases/3535.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3545,
+      "raw_file": "raw/vitaldb/cases/3545.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3562,
+      "raw_file": "raw/vitaldb/cases/3562.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3571,
+      "raw_file": "raw/vitaldb/cases/3571.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3584,
+      "raw_file": "raw/vitaldb/cases/3584.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3618,
+      "raw_file": "raw/vitaldb/cases/3618.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3620,
+      "raw_file": "raw/vitaldb/cases/3620.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3623,
+      "raw_file": "raw/vitaldb/cases/3623.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3625,
+      "raw_file": "raw/vitaldb/cases/3625.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3631,
+      "raw_file": "raw/vitaldb/cases/3631.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3648,
+      "raw_file": "raw/vitaldb/cases/3648.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3666,
+      "raw_file": "raw/vitaldb/cases/3666.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3669,
+      "raw_file": "raw/vitaldb/cases/3669.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3689,
+      "raw_file": "raw/vitaldb/cases/3689.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3784,
+      "raw_file": "raw/vitaldb/cases/3784.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3803,
+      "raw_file": "raw/vitaldb/cases/3803.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3828,
+      "raw_file": "raw/vitaldb/cases/3828.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3836,
+      "raw_file": "raw/vitaldb/cases/3836.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3876,
+      "raw_file": "raw/vitaldb/cases/3876.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3877,
+      "raw_file": "raw/vitaldb/cases/3877.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3878,
+      "raw_file": "raw/vitaldb/cases/3878.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3918,
+      "raw_file": "raw/vitaldb/cases/3918.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3930,
+      "raw_file": "raw/vitaldb/cases/3930.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3948,
+      "raw_file": "raw/vitaldb/cases/3948.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 3980,
+      "raw_file": "raw/vitaldb/cases/3980.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4010,
+      "raw_file": "raw/vitaldb/cases/4010.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4012,
+      "raw_file": "raw/vitaldb/cases/4012.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4016,
+      "raw_file": "raw/vitaldb/cases/4016.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4024,
+      "raw_file": "raw/vitaldb/cases/4024.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4032,
+      "raw_file": "raw/vitaldb/cases/4032.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4034,
+      "raw_file": "raw/vitaldb/cases/4034.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4066,
+      "raw_file": "raw/vitaldb/cases/4066.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4073,
+      "raw_file": "raw/vitaldb/cases/4073.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4076,
+      "raw_file": "raw/vitaldb/cases/4076.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4092,
+      "raw_file": "raw/vitaldb/cases/4092.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4100,
+      "raw_file": "raw/vitaldb/cases/4100.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4109,
+      "raw_file": "raw/vitaldb/cases/4109.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4116,
+      "raw_file": "raw/vitaldb/cases/4116.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4127,
+      "raw_file": "raw/vitaldb/cases/4127.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4131,
+      "raw_file": "raw/vitaldb/cases/4131.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4136,
+      "raw_file": "raw/vitaldb/cases/4136.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4149,
+      "raw_file": "raw/vitaldb/cases/4149.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4158,
+      "raw_file": "raw/vitaldb/cases/4158.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4179,
+      "raw_file": "raw/vitaldb/cases/4179.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4191,
+      "raw_file": "raw/vitaldb/cases/4191.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4205,
+      "raw_file": "raw/vitaldb/cases/4205.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4222,
+      "raw_file": "raw/vitaldb/cases/4222.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4238,
+      "raw_file": "raw/vitaldb/cases/4238.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4245,
+      "raw_file": "raw/vitaldb/cases/4245.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4255,
+      "raw_file": "raw/vitaldb/cases/4255.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4261,
+      "raw_file": "raw/vitaldb/cases/4261.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4279,
+      "raw_file": "raw/vitaldb/cases/4279.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4290,
+      "raw_file": "raw/vitaldb/cases/4290.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4297,
+      "raw_file": "raw/vitaldb/cases/4297.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4326,
+      "raw_file": "raw/vitaldb/cases/4326.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4333,
+      "raw_file": "raw/vitaldb/cases/4333.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4364,
+      "raw_file": "raw/vitaldb/cases/4364.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4383,
+      "raw_file": "raw/vitaldb/cases/4383.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4398,
+      "raw_file": "raw/vitaldb/cases/4398.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4402,
+      "raw_file": "raw/vitaldb/cases/4402.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4405,
+      "raw_file": "raw/vitaldb/cases/4405.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4409,
+      "raw_file": "raw/vitaldb/cases/4409.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4415,
+      "raw_file": "raw/vitaldb/cases/4415.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4441,
+      "raw_file": "raw/vitaldb/cases/4441.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4456,
+      "raw_file": "raw/vitaldb/cases/4456.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4461,
+      "raw_file": "raw/vitaldb/cases/4461.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4493,
+      "raw_file": "raw/vitaldb/cases/4493.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4496,
+      "raw_file": "raw/vitaldb/cases/4496.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4504,
+      "raw_file": "raw/vitaldb/cases/4504.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4505,
+      "raw_file": "raw/vitaldb/cases/4505.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4510,
+      "raw_file": "raw/vitaldb/cases/4510.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4539,
+      "raw_file": "raw/vitaldb/cases/4539.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4572,
+      "raw_file": "raw/vitaldb/cases/4572.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4577,
+      "raw_file": "raw/vitaldb/cases/4577.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4578,
+      "raw_file": "raw/vitaldb/cases/4578.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4589,
+      "raw_file": "raw/vitaldb/cases/4589.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4599,
+      "raw_file": "raw/vitaldb/cases/4599.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4618,
+      "raw_file": "raw/vitaldb/cases/4618.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4636,
+      "raw_file": "raw/vitaldb/cases/4636.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4639,
+      "raw_file": "raw/vitaldb/cases/4639.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4648,
+      "raw_file": "raw/vitaldb/cases/4648.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4649,
+      "raw_file": "raw/vitaldb/cases/4649.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4666,
+      "raw_file": "raw/vitaldb/cases/4666.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4714,
+      "raw_file": "raw/vitaldb/cases/4714.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4731,
+      "raw_file": "raw/vitaldb/cases/4731.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4739,
+      "raw_file": "raw/vitaldb/cases/4739.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4745,
+      "raw_file": "raw/vitaldb/cases/4745.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4769,
+      "raw_file": "raw/vitaldb/cases/4769.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4771,
+      "raw_file": "raw/vitaldb/cases/4771.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4798,
+      "raw_file": "raw/vitaldb/cases/4798.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4800,
+      "raw_file": "raw/vitaldb/cases/4800.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4803,
+      "raw_file": "raw/vitaldb/cases/4803.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4833,
+      "raw_file": "raw/vitaldb/cases/4833.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4845,
+      "raw_file": "raw/vitaldb/cases/4845.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4887,
+      "raw_file": "raw/vitaldb/cases/4887.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4899,
+      "raw_file": "raw/vitaldb/cases/4899.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4903,
+      "raw_file": "raw/vitaldb/cases/4903.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4905,
+      "raw_file": "raw/vitaldb/cases/4905.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4925,
+      "raw_file": "raw/vitaldb/cases/4925.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4926,
+      "raw_file": "raw/vitaldb/cases/4926.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4932,
+      "raw_file": "raw/vitaldb/cases/4932.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4940,
+      "raw_file": "raw/vitaldb/cases/4940.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4959,
+      "raw_file": "raw/vitaldb/cases/4959.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4962,
+      "raw_file": "raw/vitaldb/cases/4962.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4987,
+      "raw_file": "raw/vitaldb/cases/4987.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4988,
+      "raw_file": "raw/vitaldb/cases/4988.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 4998,
+      "raw_file": "raw/vitaldb/cases/4998.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5034,
+      "raw_file": "raw/vitaldb/cases/5034.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5055,
+      "raw_file": "raw/vitaldb/cases/5055.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5057,
+      "raw_file": "raw/vitaldb/cases/5057.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5065,
+      "raw_file": "raw/vitaldb/cases/5065.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5072,
+      "raw_file": "raw/vitaldb/cases/5072.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5084,
+      "raw_file": "raw/vitaldb/cases/5084.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5104,
+      "raw_file": "raw/vitaldb/cases/5104.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5107,
+      "raw_file": "raw/vitaldb/cases/5107.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5111,
+      "raw_file": "raw/vitaldb/cases/5111.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5115,
+      "raw_file": "raw/vitaldb/cases/5115.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5130,
+      "raw_file": "raw/vitaldb/cases/5130.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5155,
+      "raw_file": "raw/vitaldb/cases/5155.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5156,
+      "raw_file": "raw/vitaldb/cases/5156.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5163,
+      "raw_file": "raw/vitaldb/cases/5163.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5169,
+      "raw_file": "raw/vitaldb/cases/5169.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5183,
+      "raw_file": "raw/vitaldb/cases/5183.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5192,
+      "raw_file": "raw/vitaldb/cases/5192.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5217,
+      "raw_file": "raw/vitaldb/cases/5217.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5224,
+      "raw_file": "raw/vitaldb/cases/5224.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5227,
+      "raw_file": "raw/vitaldb/cases/5227.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5235,
+      "raw_file": "raw/vitaldb/cases/5235.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5243,
+      "raw_file": "raw/vitaldb/cases/5243.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5262,
+      "raw_file": "raw/vitaldb/cases/5262.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5279,
+      "raw_file": "raw/vitaldb/cases/5279.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5300,
+      "raw_file": "raw/vitaldb/cases/5300.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5302,
+      "raw_file": "raw/vitaldb/cases/5302.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5362,
+      "raw_file": "raw/vitaldb/cases/5362.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5377,
+      "raw_file": "raw/vitaldb/cases/5377.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5391,
+      "raw_file": "raw/vitaldb/cases/5391.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5392,
+      "raw_file": "raw/vitaldb/cases/5392.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5393,
+      "raw_file": "raw/vitaldb/cases/5393.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5404,
+      "raw_file": "raw/vitaldb/cases/5404.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5416,
+      "raw_file": "raw/vitaldb/cases/5416.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5428,
+      "raw_file": "raw/vitaldb/cases/5428.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5449,
+      "raw_file": "raw/vitaldb/cases/5449.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5459,
+      "raw_file": "raw/vitaldb/cases/5459.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5473,
+      "raw_file": "raw/vitaldb/cases/5473.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5474,
+      "raw_file": "raw/vitaldb/cases/5474.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5484,
+      "raw_file": "raw/vitaldb/cases/5484.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5490,
+      "raw_file": "raw/vitaldb/cases/5490.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5493,
+      "raw_file": "raw/vitaldb/cases/5493.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5501,
+      "raw_file": "raw/vitaldb/cases/5501.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5585,
+      "raw_file": "raw/vitaldb/cases/5585.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5604,
+      "raw_file": "raw/vitaldb/cases/5604.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5607,
+      "raw_file": "raw/vitaldb/cases/5607.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5637,
+      "raw_file": "raw/vitaldb/cases/5637.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5658,
+      "raw_file": "raw/vitaldb/cases/5658.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5673,
+      "raw_file": "raw/vitaldb/cases/5673.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5696,
+      "raw_file": "raw/vitaldb/cases/5696.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5697,
+      "raw_file": "raw/vitaldb/cases/5697.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5704,
+      "raw_file": "raw/vitaldb/cases/5704.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5732,
+      "raw_file": "raw/vitaldb/cases/5732.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5741,
+      "raw_file": "raw/vitaldb/cases/5741.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5743,
+      "raw_file": "raw/vitaldb/cases/5743.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5760,
+      "raw_file": "raw/vitaldb/cases/5760.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5806,
+      "raw_file": "raw/vitaldb/cases/5806.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5831,
+      "raw_file": "raw/vitaldb/cases/5831.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5844,
+      "raw_file": "raw/vitaldb/cases/5844.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5849,
+      "raw_file": "raw/vitaldb/cases/5849.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5862,
+      "raw_file": "raw/vitaldb/cases/5862.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5863,
+      "raw_file": "raw/vitaldb/cases/5863.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5865,
+      "raw_file": "raw/vitaldb/cases/5865.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5866,
+      "raw_file": "raw/vitaldb/cases/5866.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5873,
+      "raw_file": "raw/vitaldb/cases/5873.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5888,
+      "raw_file": "raw/vitaldb/cases/5888.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5902,
+      "raw_file": "raw/vitaldb/cases/5902.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5938,
+      "raw_file": "raw/vitaldb/cases/5938.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5949,
+      "raw_file": "raw/vitaldb/cases/5949.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5982,
+      "raw_file": "raw/vitaldb/cases/5982.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 5983,
+      "raw_file": "raw/vitaldb/cases/5983.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6009,
+      "raw_file": "raw/vitaldb/cases/6009.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6010,
+      "raw_file": "raw/vitaldb/cases/6010.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6012,
+      "raw_file": "raw/vitaldb/cases/6012.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6043,
+      "raw_file": "raw/vitaldb/cases/6043.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6069,
+      "raw_file": "raw/vitaldb/cases/6069.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6076,
+      "raw_file": "raw/vitaldb/cases/6076.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6085,
+      "raw_file": "raw/vitaldb/cases/6085.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6088,
+      "raw_file": "raw/vitaldb/cases/6088.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6118,
+      "raw_file": "raw/vitaldb/cases/6118.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6128,
+      "raw_file": "raw/vitaldb/cases/6128.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6154,
+      "raw_file": "raw/vitaldb/cases/6154.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6174,
+      "raw_file": "raw/vitaldb/cases/6174.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6180,
+      "raw_file": "raw/vitaldb/cases/6180.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6182,
+      "raw_file": "raw/vitaldb/cases/6182.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6185,
+      "raw_file": "raw/vitaldb/cases/6185.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6198,
+      "raw_file": "raw/vitaldb/cases/6198.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6227,
+      "raw_file": "raw/vitaldb/cases/6227.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6245,
+      "raw_file": "raw/vitaldb/cases/6245.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6254,
+      "raw_file": "raw/vitaldb/cases/6254.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6255,
+      "raw_file": "raw/vitaldb/cases/6255.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6298,
+      "raw_file": "raw/vitaldb/cases/6298.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6299,
+      "raw_file": "raw/vitaldb/cases/6299.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6309,
+      "raw_file": "raw/vitaldb/cases/6309.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6324,
+      "raw_file": "raw/vitaldb/cases/6324.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6326,
+      "raw_file": "raw/vitaldb/cases/6326.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6344,
+      "raw_file": "raw/vitaldb/cases/6344.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6354,
+      "raw_file": "raw/vitaldb/cases/6354.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6355,
+      "raw_file": "raw/vitaldb/cases/6355.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6372,
+      "raw_file": "raw/vitaldb/cases/6372.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "SNUADC/ECG_V5",
+        "Solar8000/HR"
+      ]
+    },
+    {
+      "caseid": 6374,
+      "raw_file": "raw/vitaldb/cases/6374.vital",
+      "selected_tracks": [
+        "SNUADC/ECG_II",
+        "Solar8000/HR"
+      ]
+    }
+  ]
+}
